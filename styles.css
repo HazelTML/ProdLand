@@ -36,6 +36,10 @@ h1, h2, h3 {
     margin-bottom: 15px;
 }
 
+h2 {
+    color: #ff7f50;
+}
+
 p {
     margin-bottom: 15px;
 }
@@ -231,4 +235,15 @@ footer {
         flex-direction: column;
         gap: 10px;
     }
+}
+
+.video-section {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.video-wrapper video {
+    max-width: 800px;
+    width: 100%;
+    border-radius: 10px;
 }
